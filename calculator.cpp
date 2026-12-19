@@ -2,16 +2,15 @@
 
 using namespace std;
 
-
-int add(int a, int b) {
+double add(double a, double b) {
     return a + b;
 }
 
-int sub(int a, int b) {
+double sub(double a, double b) {
     return a - b;
 }
 
-int mul(int a, int b) {
+double mul(double a, double b) {
     return a * b;
 }
 
@@ -20,7 +19,7 @@ double divide(double a, double b) {
 }
 
 int main() {
-    int a, b;
+    double a, b;
     char op;
 
     cout << "Enter two numbers: ";
