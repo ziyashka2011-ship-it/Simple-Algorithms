@@ -31,3 +31,4 @@ This repository is continuously evolving. Planned improvements include:
 - Exploring new Python concepts and libraries.
 
 Any issues or pull requests will be carefully researched!
+Note: cpp jumpscare ;)
