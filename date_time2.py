@@ -10,4 +10,4 @@ event_date = datetime.strptime(event, "%Y-%m-%d").date()
 
 
 days_left = (event_date - today).days
-print("До события осталось", days_left, "дней!")
+print("До события осталось", days_left, "дней")
